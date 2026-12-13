@@ -37,7 +37,7 @@ spec:
             app: api-gateway
       containers:
       - name: api-gateway
-        image: hajarai/api-gateway-service:26
+        image: hajarai/api-gateway-service:1
         ports:
         - containerPort: 5000
         env:
